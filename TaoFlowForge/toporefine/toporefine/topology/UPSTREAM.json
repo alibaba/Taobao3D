@@ -1,0 +1,31 @@
+{
+  "repository": "https://github.com/alibaba/Taobao3D.git",
+  "revision": "0fd317733cb719a40514565b524f96bfb4db338d",
+  "license": "Apache-2.0",
+  "copied_files": {
+    "stage2.py": {
+      "source_path": "TaoFlowForge/taoflowforge/models/stage2.py",
+      "upstream_sha256": "b8559c2901864c73ec34cada2ee521a1673bec6eba8eb3e967015bb30d868b4c",
+      "bundled_sha256": "a94f209093dac2c82b6c908937cb5d2fe29a964172d1b48032fb76b7085fd7ba",
+      "changes": "Local packaging and shared helpers; target-aware DINO key aliases"
+    },
+    "dit.py": {
+      "source_path": "TaoFlowForge/taoflowforge/models/dit.py",
+      "upstream_sha256": "27c94494570d5c4d6c693a0c90c35bf143a87f75068b438d6073d083534d5982",
+      "bundled_sha256": "9c8ef6f548ccf0a17d82085313a886dfd82b8e3ac55c0ac5c2444e6966171593",
+      "changes": "Local packaging and shared helpers"
+    },
+    "topology_decoder.py": {
+      "source_path": "TaoFlowForge/taoflowforge/models/topology_decoder.py",
+      "upstream_sha256": "4ad9739e34b27e6939b6a369f213737eb1ae9d293d90129a415f0ba976f3812f",
+      "bundled_sha256": "cbbdd5cde07bde61493a00b46d4b83c793d111539769c2017b589e9bceb26e4e",
+      "changes": "Local packaging and shared helpers"
+    }
+  },
+  "local_implementations": [
+    "attention.py",
+    "dino.py",
+    "flow.py",
+    "image.py"
+  ]
+}

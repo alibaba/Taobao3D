@@ -1,0 +1,4 @@
+torch>=2.1
+numpy>=1.24,<2
+safetensors>=0.4
+trimesh>=4

@@ -1,0 +1,6 @@
+# Dependencies of the bundled connectivity stage; no external source checkout.
+-r requirements.txt
+torch>=2.4
+Pillow>=10
+transformers>=4.57.3,<5
+tqdm>=4.66
